@@ -1,6 +1,8 @@
 # Documentación del Proyecto: Puzzle Match-3 (Halloween Edition)
 
-Este proyecto nació como un desafío para entender cómo gestionar sistemas de grillas y lógicas de combinación dentro de **Godot Engine 4.6**. A continuación, detallo las decisiones tomadas durante el desarrollo y las fuentes consultadas para resolver los problemas que fueron surgiendo.
+Este proyecto nació como un desafío para comprender cómo gestionar sistemas de grillas y lógicas de combinación dentro de Godot Engine 4.6. A continuación, se detallan las decisiones tomadas durante el desarrollo y las fuentes consultadas para resolver los distintos problemas que fueron surgiendo.
+
+Además, este proyecto representa el tercer puzzle que desarrollé para este trabajo práctico. En los intentos anteriores surgieron diversas complicaciones; principalmente, no lograba encontrar un nivel de dificultad adecuado, lo que hacía que la experiencia de juego no resultara lo suficientemente entretenida ni desafiante para el jugador.
 
 ---
 
